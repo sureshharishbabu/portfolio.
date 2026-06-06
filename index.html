@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harish Babu S | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b1120;
+    color:#f8fafc;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(11,17,32,0.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:700;
+    color:#3b82f6;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#3b82f6;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+    padding-top:100px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:3.5rem;
+    margin-bottom:10px;
+}
+
+.hero-text h1 span{
+    color:#3b82f6;
+}
+
+.hero-text h2{
+    color:#94a3b8;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#3b82f6;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    margin-right:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.profile-img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #3b82f6;
+    box-shadow:0 0 30px rgba(59,130,246,0.5);
+}
+
+section{
+    padding:100px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#3b82f6;
+}
+
+.card{
+    background:#111827;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.skills-grid,
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill{
+    text-align:center;
+    font-weight:600;
+}
+
+.project-card h3{
+    margin-bottom:10px;
+    color:#3b82f6;
+}
+
+.project-card p{
+    color:#cbd5e1;
+}
+
+.education{
+    text-align:center;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+.socials{
+    margin-top:20px;
+}
+
+.socials a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-weight:600;
+}
+
+.socials a:hover{
+    color:#3b82f6;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero{
+    text-align:center;
+    justify-content:center;
+}
+
+.hero-text h1{
+    font-size:2.4rem;
+}
+
+.profile-img{
+    width:220px;
+    height:220px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Harish Babu</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero container" id="home">
+
+<div class="hero-text">
+<h1>Hi, I'm <span>Harish Babu S</span></h1>
+<h2>MCA Student | UI/UX Enthusiast | Frontend Developer</h2>
+
+<p>
+Passionate about UI/UX design and frontend development.
+I enjoy creating modern, responsive, and user-friendly web experiences
+while continuously learning new technologies and improving my skills.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+<a href="assets/myresume.pdf"
+   class="btn"
+   download>
+   Download Resume
+</a>
+</div>
+
+<div>
+<img src="assets/harish.jpg" alt="Harish Babu" class="profile-img">
+</div>
+
+</section>
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+<p>
+I am Harish Babu S, currently pursuing Master of Computer Applications (MCA)
+at RVS College of Engineering and Technology.
+I am passionate about UI/UX Design, Frontend Development, Responsive Design,
+and modern web technologies. My goal is to build intuitive digital experiences
+that combine functionality with attractive user interfaces.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-grid">
+
+<div class="card skill">HTML5</div>
+<div class="card skill">CSS3</div>
+<div class="card skill">JavaScript</div>
+<div class="card skill">UI/UX Design</div>
+<div class="card skill">Figma</div>
+<div class="card skill">Responsive Design</div>
+<div class="card skill">Git & GitHub</div>
+<div class="card skill">Frontend Development</div>
+<div class="card skill">Database Fundamentals</div>
+<div class="card skill">Cassandra</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-grid">
+
+<div class="card project-card">
+<h3>Personal Portfolio Website</h3>
+<p>
+A modern dark-theme portfolio website built using HTML, CSS and JavaScript.
+Currently under development.
+</p>
+</div>
+
+<div class="card project-card">
+<h3>UI/UX Design Case Studies</h3>
+<p>
+Designing modern user interfaces and improving user experiences through
+wireframes and prototypes using Figma.
+</p>
+</div>
+
+<div class="card project-card">
+<h3>Database Learning Project</h3>
+<p>
+Exploring Cassandra database concepts, architecture and data modeling.
+Academic learning project in progress.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+
+<h2 class="section-title">Education</h2>
+
+<div class="card education">
+
+<h3>Master of Computer Applications (MCA)</h3>
+
+<p>
+RVS College of Engineering and Technology
+</p>
+
+<p>
+2025 - 2027
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="card contact">
+
+<p>📧 harishbabu10102004@gmail.com</p>
+
+<div class="socials">
+
+<a href="https://github.com/sureshharishbabu" target="_blank">
+GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/harish-babu-694638277" target="_blank">
+LinkedIn
+</a>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Harish Babu S | All Rights Reserved
+</footer>
+
+</body>
+</html>
